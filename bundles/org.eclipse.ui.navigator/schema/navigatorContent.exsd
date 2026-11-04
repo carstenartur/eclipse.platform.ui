@@ -225,7 +225,7 @@ In the case of &lt;b&gt;actionProvider&lt;/b&gt;, clients must define an express
          </documentation>
       </annotation>
       <complexType>
-         <sequence minOccurs="0" maxOccurs="unbounded">
+         <choice minOccurs="0" maxOccurs="unbounded">
             <element ref="not"/>
             <element ref="and"/>
             <element ref="or"/>
@@ -239,7 +239,7 @@ In the case of &lt;b&gt;actionProvider&lt;/b&gt;, clients must define an express
             <element ref="adapt"/>
             <element ref="iterate"/>
             <element ref="reference"/>
-         </sequence>
+         </choice>
       </complexType>
    </element>
 
