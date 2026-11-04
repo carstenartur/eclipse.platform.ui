@@ -369,7 +369,7 @@ The default handler for this command.  If no other handler is active, this handl
       </annotation>
       <complexType>
          <sequence>
-            <element ref="parameter"/>
+            <element ref="parameter" minOccurs="0" maxOccurs="unbounded"/>
          </sequence>
          <attribute name="class" type="string" use="required">
             <annotation>
