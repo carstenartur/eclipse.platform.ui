@@ -21,7 +21,7 @@ The &lt;code&gt;org.eclipse.e4.ui.css.core.elementProvider&lt;/code&gt; extensio
       </annotation>
       <complexType>
          <sequence>
-            <element ref="provider"/>
+            <element ref="provider" maxOccurs="unbounded"/>
          </sequence>
          <attribute name="point" type="string" use="required">
             <annotation>
